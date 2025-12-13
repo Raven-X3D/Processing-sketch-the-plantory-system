@@ -1,0 +1,109 @@
+{
+  "advertisments": {
+    "Gaming": [
+      { "information": "Minecraft 1.22 update trailer", "extra": "Focus on armadillos and new auto-crafting table" },
+      { "information": "Call of Duty: Black Ops Gulf War preorder", "extra": "Early access beta weekend" },
+      { "information": "Fortnite Chapter 6 new season", "extra": "Battle pass preview" },
+      { "information": "Roblox event: Avatar Creator bundle", "extra": "Limited-time UGC items" },
+      { "information": "Steam Autumn Sale banner", "extra": "Up to 85% off selected franchises" },
+      { "information": "GeForce NOW cloud gaming trial", "extra": "One free week of Priority tier" },
+      { "information": "League of Legends champion spotlight", "extra": "New jungle-focused assassin" },
+      { "information": "Genshin Impact 5.0 expansion", "extra": "New region and two limited characters" },
+      { "information": "Valorant Night Market ad", "extra": "Discounted random skins" },
+      { "information": "Epic Games free weekly title", "extra": "AAA game giveaway" },
+      { "information": "Honkai Star Rail banner teaser", "extra": "Limited 5-star unit reveal" },
+      { "information": "EA FC Ultimate Team promo", "extra": "New card pack animation" },
+      { "information": "Xbox Game Pass £1 trial", "extra": "Only available to new users" },
+      { "information": "PlayStation Plus discount", "extra": "Annual plan reduced" },
+      { "information": "Magic The Gathering Arena expansion", "extra": "Digital booster pack deal" },
+      { "information": "Diablo IV season refresh", "extra": "Subclass rework" },
+      { "information": "Steam Deck OLED promotion", "extra": "Comparison to original model" },
+      { "information": "Among Us new map teaser", "extra": "One new role included" },
+      { "information": "Warframe Tennocon pack", "extra": "Includes cosmetics and in-game currency" },
+      { "information": "Apex Legends season launch", "extra": "New hero and reworked map" }
+    ],
+
+    "Tech": [
+      { "information": "Samsung Galaxy S24 preorder", "extra": "AI camera features highlighted" },
+      { "information": "Apple iPhone 16 Pro camera showcase", "extra": "New periscope zoom" },
+      { "information": "NVIDIA RTX 50-series teaser", "extra": "DLSS 4 rumours" },
+      { "information": "AMD Ryzen 9000 CPUs announcement", "extra": "AM5 longevity ad" },
+      { "information": "Razer BlackShark V3 Pro sale", "extra": "Wireless model discount" },
+      { "information": "Logitech G Pro X Superlight 2", "extra": "Weight comparison with previous model" },
+      { "information": "Anker 240W USB-C cable ad", "extra": "Supports fast charging for laptops" },
+      { "information": "ASUS ROG laptop promo", "extra": "New cooling system demo" },
+      { "information": "TP-Link WiFi 7 router ad", "extra": "6 GHz throughput graphic" },
+      { "information": "Western Digital portable SSD", "extra": "Shock resistance shown" },
+      { "information": "Elgato Stream Deck MK2 banner", "extra": "Macro setup example" },
+      { "information": "Sony WH-1000XM6 noise cancelling", "extra": "Adaptive audio profile" },
+      { "information": "GoPro Hero12 promo", "extra": "Action shots montage" },
+      { "information": "Lenovo Legion Go trailer", "extra": "Detachable controllers highlight" },
+      { "information": "Corsair PSU reliability study", "extra": "80+ Gold certification" },
+      { "information": "HyperX mechanical keyboard ad", "extra": "Linear switches demo" }
+    ],
+
+    "Transport": [
+      { "information": "Trainline mobile app booking", "extra": "No hidden fees message" },
+      { "information": "London Northwestern Railway promo", "extra": "Off-peak discounts" },
+      { "information": "Uber UK 30% off first 3 rides", "extra": "Location-based push ad" },
+      { "information": "TfL tap-in/tap-out reminder", "extra": "Avoid maximum fare" },
+      { "information": "Avanti West Coast digital tickets", "extra": "Barcode scanning animation" },
+      { "information": "Scooter rental Lime advert", "extra": "Safety gear reminder" },
+      { "information": "Shell V-Power fuel efficiency ad", "extra": "Engine cleaning feature" },
+      { "information": "Cycle helmet safety campaign", "extra": "Government-funded PSA" }
+    ],
+
+    "Food & Drink": [
+      { "information": "McDonalds McCrispy promo", "extra": "Meal deal discount" },
+      { "information": "Starbucks holiday drinks", "extra": "Gingerbread latte return" },
+      { "information": "KFC £3.99 lunch offer", "extra": "Limited hours" },
+      { "information": "Tesco Clubcard savings", "extra": "Side-by-side price comparison" },
+      { "information": "JustEat free delivery weekend", "extra": "Restaurant-specific" },
+      { "information": "Red Bull gaming sponsorship clip", "extra": "eSports partnership" },
+      { "information": "Pepsi Max no sugar ad", "extra": "Taste test participants" }
+    ],
+
+    "Finance": [
+      { "information": "Monzo flex pay-later feature", "extra": "Soft credit search emphasised" },
+      { "information": "Revolut cashback promo", "extra": "Metal plan incentives" },
+      { "information": "Trading212 free share promo", "extra": "Value up to £100" },
+      { "information": "MoneySuperMarket insurance ad", "extra": "Comparison chart" },
+      { "information": "Barclays fraud warning", "extra": "Phone scams PSA" },
+      { "information": "PayPal buyer protection", "extra": "Refund example" }
+    ],
+
+    "Entertainment": [
+      { "information": "Minecraft Movie 2025 trailer", "extra": "Theatrical release date" },
+      { "information": "Disney+ subscription deal", "extra": "3-month discount" },
+      { "information": "Netflix new UK originals", "extra": "Crime drama showcase" },
+      { "information": "Amazon Prime Video sports package", "extra": "Premier League rights" },
+      { "information": "Paramount+ Top Gun promo", "extra": "Trial included" },
+      { "information": "YouTube Premium 3-month offer", "extra": "No ads preview" },
+      { "information": "Cinema advert: Wonka re-release", "extra": "Holiday special" },
+      { "information": "Spotify Wrapped teaser", "extra": "End-of-year personalised stats" }
+    ],
+
+    "Fashion": [
+      { "information": "Nike Tech Fleece winter collection", "extra": "Model wearing full tracksuit" },
+      { "information": "Adidas Originals retro sneakers", "extra": "80s style limited run" },
+      { "information": "H&M Basics sale", "extra": "2-for-1 tees" },
+      { "information": "UNIQLO HeatTech jackets", "extra": "Thermal insulation demo" },
+      { "information": "New Era caps MLB series", "extra": "Stadium shots" },
+      { "information": "JD Sports trainer wall ad", "extra": "Discount banners" }
+    ],
+
+    "Misc": [
+      { "information": "Duolingo language course", "extra": "Mascot animation" },
+      { "information": "Random university open day", "extra": "Local campus highlight" },
+      { "information": "Charity water crisis PSA", "extra": "Donation link" },
+      { "information": "National Lottery £10m draw", "extra": "Winner interview" },
+      { "information": "Holiday package to Tenerife", "extra": "Early-bird pricing" },
+      { "information": "Local gym membership offer", "extra": "New equipment tour" },
+      { "information": "Pet adoption awareness ad", "extra": "Shelter spotlight" },
+      { "information": "Sunglasses anti-glare tech", "extra": "Demo with reflections" },
+      { "information": "Random crypto exchange ad", "extra": "High APR teaser" },
+      { "information": "Air purifier pollen filter", "extra": "Before/after visual" },
+      { "information": "IKEA furniture assembly service", "extra": "Time-saving example" }
+    ]
+  }
+}
